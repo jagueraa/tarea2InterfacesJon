@@ -1,0 +1,173 @@
+/* auth.css */
+/* ====== BASE ====== */
+.auth-body {
+  font-family: 'Inter', sans-serif;
+  margin: 0;
+  background: linear-gradient(135deg, #111827, #1f2937);
+  color: #f9fafb;
+}
+
+/* HEADER */
+.auth-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 16px 24px;
+}
+
+.auth-logo {
+  font-family: 'Anton', sans-serif;
+  font-size: 22px;
+  text-decoration: none;
+  color: #f9fafb;
+}
+.auth-logo span {
+  color: #ef4444;
+}
+
+.auth-header__link {
+  color: #e5e7eb;
+  text-decoration: none;
+  font-size: 14px;
+}
+.auth-header__link strong {
+  color: #f97316;
+}
+
+/* CONTENEDOR */
+.auth-main {
+  min-height: calc(100vh - 70px);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 24px;
+}
+
+.auth-card {
+  background: #111827;
+  border-radius: 12px;
+  padding: 24px;
+  max-width: 420px;
+  width: 100%;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+}
+
+.auth-title {
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+/* MENSAJES */
+.messageDiv {
+  background: #111827;
+  border: 1px solid #f97316;
+  padding: 10px;
+  border-radius: 8px;
+  margin-bottom: 12px;
+  text-align: center;
+}
+
+/* INPUT GROUP */
+.input-group {
+  position: relative;
+  margin-bottom: 18px;
+}
+
+.input-icon {
+  position: absolute;
+  left: 10px;
+  top: 50%;
+  transform: translateY(-50%);
+  color: #9ca3af;
+  font-size: 14px;
+}
+
+.input-group input {
+  width: 100%;
+  padding: 12px 40px 8px 32px;
+  background: #020617;          /* MISMO FONDO PARA TODOS */
+  border: 1px solid #374151;
+  border-radius: 8px;
+  color: #f9fafb;
+  outline: none;
+}
+
+/* Placeholder flotante */
+.input-group input::placeholder {
+  color: transparent;
+}
+
+.input-group label {
+  position: absolute;
+  left: 32px;
+  top: 50%;
+  transform: translateY(-50%);
+  font-size: 13px;
+  color: #9ca3af;
+  transition: 0.2s ease;
+}
+
+.input-group input:focus {
+  border-color: #f97316;
+}
+
+.input-group input:focus + label,
+.input-group input:not(:placeholder-shown) + label {
+  top: 4px;
+  font-size: 11px;
+  color: #f97316;
+}
+
+/* Botón ojo */
+.toggle-password {
+  position: absolute;
+  right: 12px;
+  top: 50%;
+  transform: translateY(-50%);
+  background: transparent;
+  border: none;
+  cursor: pointer;
+  color: #9ca3af;
+}
+
+/* Botón principal */
+.auth-btn {
+  width: 100%;
+  padding: 12px 0;
+  background: #ef4444;
+  border: none;
+  color: white;
+  border-radius: 8px;
+  font-weight: bold;
+  cursor: pointer;
+}
+.auth-btn:hover {
+  background: #dc2626;
+}
+
+.auth-switch {
+  text-align: center;
+  margin-top: 16px;
+}
+
+/* LOPD */
+.lopd {
+  font-size: 12px;
+  margin-bottom: 12px;
+}
+.lopd label {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+.lopd input[type="checkbox"] {
+  accent-color: #f97316;
+}
+
+/* Autofill Chrome para que no cambie colores */
+input:-webkit-autofill,
+input:-webkit-autofill:hover,
+input:-webkit-autofill:focus {
+  -webkit-box-shadow: 0 0 0px 1000px #020617 inset !important;
+  -webkit-text-fill-color: #f9fafb !important;
+}

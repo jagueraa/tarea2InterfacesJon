@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Boilerplate de sitio web con estructura semántica y Flexbox.">
+  <meta name="author" content="Jon">
+  <title>Powerlifting Jon</title>
+
+  <!-- Normalize -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/normalize/8.0.1/normalize.min.css">
+
+  <!-- Fuentes e iconos -->
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&family=Anton&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+  <!-- CSS principal (Tarea 1) -->
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="site">
+    <!-- HEADER -->
+    <header class="header">
+      <div class="logo">
+        <img src="" alt="Logo del sitio" class="logo__img">
+        <h1 class="logo__title">POWER<span>LIFTING</span></h1>
+      </div>
+
+      <nav class="nav">
+        <ul class="nav__list">
+          <li><a href="#inicio" class="nav__link">Inicio</a></li>
+          <li><a href="#secciones" class="nav__link">Secciones</a></li>
+          <li><a href="#contacto" class="nav__link">Contacto</a></li>
+          <!-- Icono usuario (login/registro) -->
+          <li>
+            <a href="login.html" class="nav__link" title="Iniciar sesión o registrarse">
+              <i class="fa-solid fa-user"></i>
+            </a>
+          </li>
+        </ul>
+      </nav>
+    </header>
+
+    <!-- HERO -->
+    <section class="hero" id="inicio">
+      <div class="hero__text">
+        <h2 class="hero__title">Entrena fuerte, entrena bien</h2>
+        <p class="hero__subtitle">Powerlifting básico para mejorar sentadilla, banca y peso muerto.</p>
+      </div>
+      <img src="img/2.jpg" alt="Imagen de entrenamiento" class="hero__img">
+    </section>
+
+    <!-- LAYOUT PRINCIPAL -->
+    <div class="layout" id="secciones">
+      <main class="main">
+        <section class="cards">
+
+          <article class="card">
+            <img src="img/4.jpg" class="card__img" alt="Rutina 5x5">
+            <h3 class="card__title">Rutina 5x5</h3>
+            <p class="card__txt">Un clásico para ganar fuerza de forma progresiva.</p>
+            <a href="#" class="card__btn">Ver más</a>
+          </article>
+
+          <article class="card">
+            <img src="img/3.jpg" class="card__img" alt="Rutina de banca">
+            <h3 class="card__title">Mejora tu banca</h3>
+            <p class="card__txt">Técnica, set-up y control de la barra para evitar lesiones.</p>
+            <a href="#" class="card__btn">Ver más</a>
+          </article>
+
+          <article class="card">
+            <img src="img/1.jpg" class="card__img" alt="Peso muerto">
+            <h3 class="card__title">Peso muerto</h3>
+            <p class="card__txt">Aprende técnica correcta para evitar lesiones.</p>
+            <a href="#" class="card__btn">Ver más</a>
+          </article>
+
+        </section>
+      </main>
+
+      <aside class="aside">
+        <h3 class="aside__title">Consejos rápidos</h3>
+        <ul class="aside__list">
+          <li>Calentamiento específico.</li>
+          <li>Control técnico antes de subir carga.</li>
+          <li>Descanso adecuado.</li>
+        </ul>
+
+        <h3 class="aside__title" id="contacto">Redes</h3>
+        <ul class="aside__social">
+          <li><a href="#">Instagram</a></li>
+          <li><a href="#">TikTok</a></li>
+          <li><a href="#">YouTube</a></li>
+        </ul>
+      </aside>
+    </div>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+      <p>© 2025 Powerlifting Jon  2º DAW</p>
+      <div class="footer__icons">
+        <a href="#"><i class="fa-brands fa-instagram"></i></a>
+        <a href="#"><i class="fa-brands fa-tiktok"></i></a>
+        <a href="#"><i class="fa-brands fa-youtube"></i></a>
+      </div>
+    </footer>
+  </div>
+</body>
+</html>

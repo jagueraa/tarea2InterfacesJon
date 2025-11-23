@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Registro • Powerlifting Jon</title>
+
+  <!-- Normalize + fuentes + iconos -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/normalize/8.0.1/normalize.min.css">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&family=Anton&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+  <!-- CSS del formulario -->
+  <link rel="stylesheet" href="auth.css">
+
+  <!-- Firebase -->
+  <script type="module" src="firebaseauth.js"></script>
+</head>
+
+<body class="auth-body">
+
+  <header class="auth-header">
+    <a href="index.html" class="auth-logo">POWER<span>LIFT</span></a>
+    <a href="login.html" class="auth-header__link">
+      ¿Ya tienes cuenta? <strong>Inicia sesión</strong>
+    </a>
+  </header>
+
+  <main class="auth-main">
+    <section class="auth-card">
+      <h1 class="auth-title">Crear cuenta</h1>
+
+      <form id="registerForm">
+        <div id="signUpMessage" class="messageDiv" style="display:none;"></div>
+
+        <div class="input-group">
+          <i class="fas fa-user input-icon"></i>
+          <input type="text" id="firstName" required placeholder=" ">
+          <label for="firstName">Nombre</label>
+        </div>
+
+        <div class="input-group">
+          <i class="fas fa-user input-icon"></i>
+          <input type="text" id="lastName" required placeholder=" ">
+          <label for="lastName">Apellidos</label>
+        </div>
+
+        <div class="input-group">
+          <i class="fas fa-location-dot input-icon"></i>
+          <input type="text" id="address" required placeholder=" ">
+          <label for="address">Dirección</label>
+        </div>
+
+        <div class="input-group">
+          <i class="fas fa-calendar input-icon"></i>
+          <input type="number" id="birthYear" required min="1900" max="2100" placeholder=" ">
+          <label for="birthYear">Año de nacimiento</label>
+        </div>
+
+        <div class="input-group">
+          <i class="fas fa-envelope input-icon"></i>
+          <input type="email" id="regEmail" required placeholder=" ">
+          <label for="regEmail">Correo electrónico</label>
+        </div>
+
+        <div class="input-group">
+          <i class="fas fa-lock input-icon"></i>
+          <input type="password" id="regPassword" required placeholder=" ">
+          <label for="regPassword">Contraseña</label>
+          <!-- 👇 aquí llamamos a la función JS -->
+          <button type="button"
+                  class="toggle-password"
+                  onclick="togglePassword('regPassword', this)">
+            <i class="fa-regular fa-eye"></i>
+          </button>
+        </div>
+
+        <div class="input-group">
+          <i class="fas fa-lock input-icon"></i>
+          <input type="password" id="regPassword2" required placeholder=" ">
+          <label for="regPassword2">Repite la contraseña</label>
+          <button type="button"
+                  class="toggle-password"
+                  onclick="togglePassword('regPassword2', this)">
+            <i class="fa-regular fa-eye"></i>
+          </button>
+        </div>
+
+        <div class="lopd">
+          <label><input type="checkbox" id="lopdCheck" required> Acepto el aviso legal</label>
+          <small>Los datos se usarán solo para gestionar el acceso.</small>
+        </div>
+
+        <button class="auth-btn" id="submitSignUp">Crear cuenta</button>
+      </form>
+
+      <p class="auth-switch">
+        ¿Ya tienes cuenta?
+        <a href="login.html">Inicia sesión aquí</a>
+      </p>
+    </section>
+  </main>
+
+  <!-- JS para mostrar/ocultar contraseña -->
+  <script src="auth-ui.js"></script>
+</body>
+</html>
